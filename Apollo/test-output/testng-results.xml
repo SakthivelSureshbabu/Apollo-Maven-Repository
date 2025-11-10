@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Buy Best respiratory Products Online in India - Apollo Pharmacy]]>
+    </line>
+    <line>
+      <![CDATA[Buy Fast&Up Lung Detox N-Acetylcysteine + Vitamin C Strawberry Flavour, 20 Effervescent Tablets | For Lung Health | 19 Minutes Delivery | Apollo Pharmacy]]>
+    </line>
+    <line>
+      <![CDATA[https://www.apollopharmacy.in/medicines-cart?source=]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-11-10T17:33:49 IST" name="Default suite" finished-at="2025-11-10T17:34:06 IST" duration-ms="16343">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Runner@37ceb1df]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-11-10T17:33:49 IST" name="Default test" finished-at="2025-11-10T17:34:06 IST" duration-ms="16343">
+      <class name="Runner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:Runner@37ceb1df]" started-at="2025-11-10T17:33:50 IST" name="setUpClass" finished-at="2025-11-10T17:33:50 IST" duration-ms="148" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@5cbb84b1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Runner@37ceb1df]" started-at="2025-11-10T17:33:50 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-10T17:34:06 IST" duration-ms="16161" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Check if cart empty after deletion"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Check cart"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Buy Best respiratory Products Online in India - Apollo Pharmacy]]>
+            </line>
+            <line>
+              <![CDATA[Buy Fast&Up Lung Detox N-Acetylcysteine + Vitamin C Strawberry Flavour, 20 Effervescent Tablets | For Lung Health | 19 Minutes Delivery | Apollo Pharmacy]]>
+            </line>
+            <line>
+              <![CDATA[https://www.apollopharmacy.in/medicines-cart?source=]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:Runner@37ceb1df]" started-at="2025-11-10T17:34:06 IST" name="tearDownClass" finished-at="2025-11-10T17:34:06 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- Runner -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
